@@ -71,3 +71,16 @@ net use P: \\<phone-ip>@8080\DavWWWRoot /user:android <password> /persistent:yes
 | `ui/` | Compose screens: Home, Activity, Settings, folder picker |
 
 Traffic is plain HTTP, so use it on networks you trust.
+
+## Release signing
+Release builds are signed with the key described in `keystore.properties` at the project root (not in git):
+```properties
+storeFile=pocketdav-release.jks
+storePassword=...
+keyAlias=pocketdav
+keyPassword=...
+```
+Without that file, `assembleRelease` falls back to the debug key.
+
+## Credits
+This app was written by [Claude](https://claude.com/claude-code) (Anthropic's AI model, through Claude Code), directed and tested by [Danny-06](https://github.com/Danny-06).

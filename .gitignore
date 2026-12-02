@@ -9,3 +9,4 @@ local.properties
 dist/
 *.jks
 *.keystore
+keystore.properties
