@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Folder -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38 h16 l5,5 h23 a4,4 0 0 1 4,4 v22 a4,4 0 0 1 -4,4 h-44 a4,4 0 0 1 -4,-4 v-27 a4,4 0 0 1 4,-4 z" />
+    <!-- Up / down arrows -->
+    <path
+        android:fillColor="#1F5FBF"
+        android:pathData="M46,52 l-6,6.5 h4 v8 h4 v-8 h4 z" />
+    <path
+        android:fillColor="#1F5FBF"
+        android:pathData="M62,67 l6,-6.5 h-4 v-8 h-4 v8 h-4 z" />
+</vector>
