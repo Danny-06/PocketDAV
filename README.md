@@ -1,4 +1,4 @@
-# PocketDAV
+﻿# PocketDAV
 
 An Android app (Kotlin + Jetpack Compose, Material 3) that turns your phone into a **WebDAV server** you can map as a drive in **Windows 11 File Explorer**. You don't need to install anything on the PC.
 
@@ -34,15 +34,15 @@ Requires JDK 17 (set `JAVA_HOME`) and the Android SDK (API 35). The release buil
 .\gradlew.bat assembleRelease
 ```
 ```powershell
-adb install -r app\build\outputs\apk\debug\app-debug.apk
+adb install -r app\build\outputs\apk\release\app-release.apk
 ```
 On first launch, tap **Allow access** and enable *All files access* for PocketDAV.
 
 ## Connect from Windows 11
 1. Phone and PC on the same network (or PC joined to the phone's hotspot).
 2. In the app tap the power button.
-3. On the PC: File Explorer → **This PC** → **⋯** → **Map network drive**.
-4. Folder: `\\<phone-ip>@8080\DavWWWRoot` (shown in the app) → Finish → sign in with the username/password from the app.
+3. On the PC: File Explorer â†’ **This PC** â†’ **â‹¯** â†’ **Map network drive**.
+4. Folder: `\\<phone-ip>@8080\DavWWWRoot` (shown in the app) â†’ Finish â†’ sign in with the username/password from the app.
 
 Or in PowerShell:
 ```powershell
@@ -54,8 +54,8 @@ net use P: \\<phone-ip>@8080\DavWWWRoot /user:android <password> /persistent:yes
   ```powershell
   Set-ItemProperty -Path HKLM:\SYSTEM\CurrentControlSet\Services\WebClient\Parameters -Name FileSizeLimitInBytes -Value 0xFFFFFFFF; Restart-Service WebClient
   ```
-- **Big videos take long to open:** Windows' WebDAV client downloads the *whole* file before any app can read it (a 500 MB file took about 27 s on a 19 MB/s Wi-Fi link). To stream instead, open the web browser address (`http://<phone-ip>:8080/`) and click the video. The player page uses Range requests, so playback starts at once and seeking is instant. In VLC, use *Media → Open Network Stream* with the file's `http://` address.
-- **Slow first connection:** Settings → Network & internet → Proxy → turn off *Automatically detect settings*.
+- **Big videos take long to open:** Windows' WebDAV client downloads the *whole* file before any app can read it (a 500 MB file took about 27 s on a 19 MB/s Wi-Fi link). To stream instead, open the web browser address (`http://<phone-ip>:8080/`) and click the video. The player page uses Range requests, so playback starts at once and seeking is instant. In VLC, use *Media â†’ Open Network Stream* with the file's `http://` address.
+- **Slow first connection:** Settings â†’ Network & internet â†’ Proxy â†’ turn off *Automatically detect settings*.
 - **"Network path not found":** check both devices are on the same network, and that the `WebClient` service is running (`Start-Service WebClient` as Admin).
 
 ## Project layout
