@@ -1,5 +1,7 @@
 ﻿# PocketDAV
 
+> This app was written by [Claude](https://claude.com/claude-code) (Anthropic's AI model, through Claude Code), directed and tested by [Danny-06](https://github.com/Danny-06).
+
 An Android app (Kotlin + Jetpack Compose, Material 3) that turns your phone into a **WebDAV server** you can map as a drive in **Windows 11 File Explorer**. You don't need to install anything on the PC.
 
 ## Features
@@ -81,6 +83,3 @@ keyAlias=pocketdav
 keyPassword=...
 ```
 Without that file, `assembleRelease` falls back to the debug key.
-
-## Credits
-This app was written by [Claude](https://claude.com/claude-code) (Anthropic's AI model, through Claude Code), directed and tested by [Danny-06](https://github.com/Danny-06).
